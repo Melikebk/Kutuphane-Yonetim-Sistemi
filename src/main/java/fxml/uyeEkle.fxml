@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<AnchorPane prefHeight="500.0" prefWidth="600.0"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Controller.UyeEkleController">
+
+    <children>
+
+        <VBox layoutX="50" layoutY="20" spacing="20">
+
+            <children>
+
+                <Label text="Üye Ekle" style="-fx-font-size: 26px; -fx-font-weight: bold;"/>
+
+                <!-- FORM -->
+                <GridPane hgap="15" vgap="15">
+                    <padding>
+                        <Insets top="10" bottom="10" left="10" right="10"/>
+                    </padding>
+
+                    <children>
+
+                        <!-- Üye No (Otomatik) -->
+                        <Label text="Üye No:" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+                        <TextField fx:id="uyeNoField"
+                                   prefWidth="200"
+                                   editable="false"
+                                   promptText="Otomatik oluşturulacak"
+                                   GridPane.rowIndex="0" GridPane.columnIndex="1" />
+
+                        <!-- Ad -->
+                        <Label text="Ad:" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+                        <TextField fx:id="adField"
+                                   prefWidth="200"
+                                   GridPane.rowIndex="1" GridPane.columnIndex="1" />
+
+                        <!-- Soyad -->
+                        <Label text="Soyad:" GridPane.rowIndex="1" GridPane.columnIndex="2" />
+                        <TextField fx:id="soyadField"
+                                   prefWidth="200"
+                                   GridPane.rowIndex="1" GridPane.columnIndex="3" />
+
+                        <!-- Telefon -->
+                        <Label text="Telefon:" GridPane.rowIndex="2" GridPane.columnIndex="0" />
+                        <TextField fx:id="telefonField"
+                                   prefWidth="200"
+                                   promptText="5xx xxx xx xx"
+                                   GridPane.rowIndex="2" GridPane.columnIndex="1" />
+
+                        <!-- E-posta -->
+                        <Label text="E-posta:" GridPane.rowIndex="2" GridPane.columnIndex="2" />
+                        <TextField fx:id="emailField"
+                                   prefWidth="200"
+                                   GridPane.rowIndex="2" GridPane.columnIndex="3" />
+
+                        <!-- Adres -->
+                        <Label text="Adres:" GridPane.rowIndex="3" GridPane.columnIndex="0" />
+                        <TextArea fx:id="adresField"
+                                  prefWidth="420"
+                                  prefHeight="80"
+                                  GridPane.rowIndex="3"
+                                  GridPane.columnIndex="1"
+                                  GridPane.columnSpan="3" />
+
+                    </children>
+                </GridPane>
+
+                <!-- BUTONLAR -->
+                <HBox spacing="20">
+                    <children>
+
+                        <Button text="Kaydet"
+                                prefWidth="120"
+                                onAction="#uyeKaydet"
+                                style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-size: 14px;" />
+
+                        <Button text="Geri"
+                                prefWidth="120"
+                                onAction="#geriDon"
+                                style="-fx-background-color: #9E9E9E; -fx-text-fill: white; -fx-font-size: 14px;" />
+
+                    </children>
+                </HBox>
+
+            </children>
+
+        </VBox>
+
+    </children>
+
+</AnchorPane>

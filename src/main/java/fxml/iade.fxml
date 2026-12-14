@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="220" prefWidth="400" xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Controller.IadeController">
+
+    <children>
+
+        <VBox spacing="15" alignment="CENTER" layoutX="50" layoutY="30" prefWidth="300">
+
+            <Label text="Kitap İade" style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+            <HBox spacing="10">
+                <Label text="Kitap ISBN:" prefWidth="120"/>
+                <TextField fx:id="txtIsbn" promptText="ISBN girin"/>
+            </HBox>
+
+            <HBox spacing="20" alignment="CENTER">
+                <Button text="İade Et" prefWidth="120" onAction="#iadeEt"/>
+                <Button text="Temizle" prefWidth="120" onAction="#temizle"/>
+            </HBox>
+
+        </VBox>
+
+    </children>
+
+</AnchorPane>

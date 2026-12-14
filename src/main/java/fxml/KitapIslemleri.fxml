@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Controller.KitapIslemleriControlleri">
+
+    <!-- Üst Başlık -->
+    <HBox prefHeight="70"
+          style="-fx-background-color: #2B3A55;"
+          AnchorPane.topAnchor="0"
+          AnchorPane.leftAnchor="0"
+          AnchorPane.rightAnchor="0">
+
+        <children>
+            <Label text="Kitap İşlemleri"
+                   style="-fx-text-fill: white; -fx-font-size: 26px; -fx-padding: 20 0 0 20;" />
+        </children>
+    </HBox>
+
+    <!-- Sol Menü -->
+    <VBox prefWidth="210" spacing="15"
+          style="-fx-background-color: #E8E8E8;"
+          AnchorPane.topAnchor="70"
+          AnchorPane.leftAnchor="0"
+          AnchorPane.bottomAnchor="0">
+
+        <padding>
+            <Insets top="20" left="20" right="20" />
+        </padding>
+
+        <children>
+            <Button fx:id="ekleButton" text="📘 Kitap Ekle"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: #2B3A55; -fx-text-fill: white;"
+                    onAction="#kitapEkle"/>
+
+            <Button fx:id="listeleButton" text="📚 Kitap Listele"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: #2B3A55; -fx-text-fill: white;"
+                    onAction="#kitapListele"/>
+
+            <Button fx:id="guncelleButton" text="✏️ Kitap Güncelle"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: #2B3A55; -fx-text-fill: white;"
+                    onAction="#kitapGuncelle"/>
+
+            <Button fx:id="silButton" text="🗑️ Kitap Sil"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: #2B3A55; -fx-text-fill: white;"
+                    onAction="#kitapSil"/>
+        </children>
+
+    </VBox>
+
+    <!-- İçerik Alanı -->
+    <StackPane fx:id="contentArea"
+               style="-fx-background-color: white; -fx-border-color: #ccc;"
+               AnchorPane.topAnchor="70"
+               AnchorPane.leftAnchor="210"
+               AnchorPane.rightAnchor="0"
+               AnchorPane.bottomAnchor="0">
+
+        <children>
+            <Label text="Lütfen soldan bir işlem seçiniz."
+                   style="-fx-text-fill: #555; -fx-font-size: 20px;" />
+        </children>
+<AnchorPane fx:id="grafikPaneli"
+            prefHeight="400" prefWidth="600"
+            style="-fx-background-color: white;">
+</AnchorPane>
+
+    </StackPane>
+
+</AnchorPane>

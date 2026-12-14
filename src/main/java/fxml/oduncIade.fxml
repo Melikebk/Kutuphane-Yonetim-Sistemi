@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane prefWidth="800" prefHeight="500"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Controller.OduncIadePanelController"
+>
+
+    <!-- SOL MENÜ -->
+    <left>
+        <VBox spacing="20" alignment="TOP_CENTER" prefWidth="200" style="-fx-background-color: #2E3B4E;">
+            <Label text="İşlemler" style="-fx-text-fill: white; -fx-font-size: 20px; -fx-padding: 20 0 10 0;" />
+
+            <Button text="Ödünç Ver" prefWidth="150" onAction="#acOduncVer"
+                    style="-fx-background-color: #4E89FF; -fx-text-fill: white;"/>
+
+            <Button text="Kitap İade" prefWidth="150" onAction="#acIadeEt"
+                    style="-fx-background-color: #4E89FF; -fx-text-fill: white;"/>
+        </VBox>
+    </left>
+
+    <!-- SAĞ TARAF (İçerik Yükleme Alanı) -->
+    <center>
+        <AnchorPane fx:id="icerikAlan" />
+    </center>
+
+</BorderPane>

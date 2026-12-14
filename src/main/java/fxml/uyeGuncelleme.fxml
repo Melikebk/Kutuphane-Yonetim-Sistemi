@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<AnchorPane prefHeight="520.0" prefWidth="620.0"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Controller.UyeGuncelleController">
+
+    <children>
+
+        <VBox spacing="20" layoutX="40" layoutY="20">
+
+            <children>
+
+                <Label text="Üye Güncelle"
+                       style="-fx-font-size: 26px; -fx-font-weight: bold;" />
+
+                <!-- Üye No alanı + getir butonu -->
+                <HBox spacing="10">
+                    <children>
+                        <Label text="Üye No:" style="-fx-font-size: 14px;" />
+                        <TextField fx:id="uyeNoField"
+                                   prefWidth="120"
+                                   promptText="Üye No girin" />
+
+                        <Button text="Üyeyi Getir"
+                                prefWidth="120"
+                                onAction="#uyeGetir"
+                                style="-fx-background-color: #2B3A55; -fx-text-fill: white;" />
+                    </children>
+                </HBox>
+
+                <!-- FORM ALANI -->
+                <GridPane hgap="15" vgap="15">
+                    <padding>
+                        <Insets top="10" bottom="10" left="10" right="10"/>
+                    </padding>
+
+                    <children>
+
+                        <!-- Ad -->
+                        <Label text="Ad:" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+                        <TextField fx:id="adField"
+                                   prefWidth="200"
+                                   GridPane.rowIndex="0" GridPane.columnIndex="1" />
+
+                        <!-- Soyad -->
+                        <Label text="Soyad:" GridPane.rowIndex="0" GridPane.columnIndex="2" />
+                        <TextField fx:id="soyadField"
+                                   prefWidth="200"
+                                   GridPane.rowIndex="0" GridPane.columnIndex="3" />
+
+                        <!-- Telefon -->
+                        <Label text="Telefon:" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+                        <TextField fx:id="telefonField"
+                                   prefWidth="200"
+                                   GridPane.rowIndex="1" GridPane.columnIndex="1" />
+
+                        <!-- E-posta -->
+                        <Label text="E-posta:" GridPane.rowIndex="1" GridPane.columnIndex="2" />
+                        <TextField fx:id="epostaField"
+                                   prefWidth="200"
+                                   GridPane.rowIndex="1" GridPane.columnIndex="3" />
+
+                        <!-- Adres -->
+                        <Label text="Adres:" GridPane.rowIndex="2" GridPane.columnIndex="0" />
+                        <TextArea fx:id="adresField"
+                                  prefWidth="420" prefHeight="80"
+                                  GridPane.rowIndex="2" GridPane.columnIndex="1"
+                                  GridPane.columnSpan="3" />
+                    </children>
+                </GridPane>
+
+                <!-- BUTONLAR -->
+                <HBox spacing="20">
+                    <children>
+                        <Button text="Güncelle"
+                                prefWidth="120"
+                                onAction="#uyeGuncelle"
+                                style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-size: 14px;" />
+
+                        <Button text="Geri"
+                                prefWidth="120"
+                                onAction="#geriGit"
+                                style="-fx-background-color: #9E9E9E; -fx-text-fill: white; -fx-font-size: 14px;" />
+                    </children>
+                </HBox>
+
+            </children>
+
+        </VBox>
+
+    </children>
+
+</AnchorPane>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="530.0" prefWidth="750.0"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="Controller.UyeListeleController">
+
+    <!-- Üst bar -->
+    <HBox spacing="20" layoutX="20" layoutY="20">
+        <children>
+            <Label text="Üye Listeleme"
+                   style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2B3A55;" />
+
+            <Button text="Yenile"
+                    onAction="#tabloYenile"
+                    prefWidth="100"
+                    style="-fx-background-color: #2B3A55; -fx-text-fill: white;" />
+        </children>
+    </HBox>
+
+    <!-- TABLO ALANI -->
+    <VBox layoutX="20" layoutY="80" prefWidth="710" prefHeight="430">
+        <children>
+
+            <TableView fx:id="uyeTablo" prefHeight="400" prefWidth="710">
+                <columns>
+
+                    <TableColumn fx:id="colUyeNo" text="Üye No" prefWidth="80"/>
+                    <TableColumn fx:id="colAd" text="Ad" prefWidth="120"/>
+                    <TableColumn fx:id="colSoyad" text="Soyad" prefWidth="120"/>
+                    <TableColumn fx:id="colTelefon" text="Telefon" prefWidth="120"/>
+                    <TableColumn fx:id="colEmail" text="E-posta" prefWidth="150"/>
+                    <TableColumn fx:id="colAdres" text="Adres" prefWidth="200"/>
+
+                </columns>
+            </TableView>
+
+        </children>
+    </VBox>
+
+</AnchorPane>

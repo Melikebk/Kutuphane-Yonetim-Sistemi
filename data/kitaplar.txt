@@ -1,0 +1,8 @@
+1005;Kürk Mantolu Madonna;Sabahattin Ali;2019;Yapı Kredi Yayınları;Roman;1
+1006;Tutunamayanlar;Oğuz Atay;2018;İletişim Yayınları;Roman;1
+1007;1984;George Orwell;2021;Can Yayınları;Distopya;1
+1008;Suç ve Ceza;Fyodor Dostoyevski;2017;İş Bankası Kültür;Klasik;1
+1009;Beyaz Diş;Jack London;2018;İş Bankası Kültür;Macera;1
+1011;Sapiens;Yuval Noah Harari;2020;Kolektif Kitap;yrhf;1
+1012;Homo Deus;Yuval Noah Harari;2019;Kolektif Kitap;Felsefe;1
+1013;hgfdjgfjd;djfhvjkdghdk;2025;shsgfjhsgjd;fyhf;1111111

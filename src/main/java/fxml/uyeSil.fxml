@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="250" prefWidth="400" xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Controller.UyeSilController">
+
+    <children>
+
+        <VBox spacing="15" alignment="CENTER" layoutX="50" layoutY="30" prefWidth="300">
+
+            <Label text="Üye Silme" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+            <HBox spacing="10">
+                <Label text="Üye No:" prefWidth="120"/>
+                <TextField fx:id="txtUyeNo" promptText="Üye numarasını girin"/>
+            </HBox>
+
+            <HBox spacing="20" alignment="CENTER">
+                <Button text="Sil" prefWidth="100" onAction="#uyeSil"/>
+                <Button text="İptal" prefWidth="100" onAction="#iptal"/>
+            </HBox>
+
+        </VBox>
+
+    </children>
+
+</AnchorPane>
