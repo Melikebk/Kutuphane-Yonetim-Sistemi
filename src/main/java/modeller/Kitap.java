@@ -45,17 +45,11 @@ public class Kitap {
     public int getStok() { return stok; }
     public void setStok(int stok) { this.stok = stok; }
 
-
-
-
-
-
    
     public String getDurum() {
         return stok > 0 ? "Müsait" : "Ödünç Verildi";
     }
 
- 
     public String toFileString() {
         return isbn + ";" + kitapAdi + ";" + yazar + ";" + yayinYili + ";" +
                yayinEvi + ";" + tur + ";" + stok;
