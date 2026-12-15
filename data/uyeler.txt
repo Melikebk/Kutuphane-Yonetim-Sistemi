@@ -4,5 +4,4 @@
 1005;Esma;Öztürk;5794651323;esma.ozturkk@gmail.com;Adana;1
 1007;Emrah;Gürbüz;5245563255;gurbuzemrah@gmail.com;Ankara;1
 1008;Funda;Sarı;5764512045;fundasari@gmail.com;Trabzon;1
-1009;Dfxcgö;Hghfgd;5412512012;jnpklskjdgkjd@gmail.com;gjhbmökygh;1
 1010;Meliha;Akçal;5232546585;akcalmeliha@gmail.com;Mersin;1
